@@ -2,12 +2,12 @@
 
 ## Obtenir de l'aide
 * [Site officiel](https://git-scm.com/)
-* TODO: ajouter un lien vers le livre "Pro Git book" en français
-* TODO: ajouter un lien vers la table des matières du guide référence
+* [Pro Git book](https://github.com/progit/progit2/releases/download/2.1.450/progit.pdf)
+* [Table des matières](https://git-scm.com/book/en/v2)
 
 ## Créer un dépôt
-TODO: compléter avec les 2 façons de créer un dépôt localement
-
+*[Initialiser un dépôt local](https://git-scm.com/docs/git-init)
+*[Faire une copie d’un dépôt existant](https://git-scm.com/docs/git-clone)
 ## Enregistrer les modifications pour la validation
 
 ## Consulter l'état des fichiers
